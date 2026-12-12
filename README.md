@@ -1,6 +1,6 @@
 # Jaehun Kim
 
-Product Engineer at [Wemeet Mobility](https://wemeetmobility.com/) since Nov 2026. Based in Goyang, South Korea (Seoul metro).
+Product Engineer at [Wemeet Mobility](https://wemeetmobility.com/) since Nov 2026. Based in Seoul, South Korea.
 10 years of experience since 2016: 7 in full-stack product engineering and 3 in deep learning.
 Previously at Eoding (Dec 2019 - Nov 2026), building travel-agency software end to end: a ChatGPT App listed in the OpenAI Apps directory, an ERP AI content agent, and a web builder used by 200+ paying travel agencies.
 
