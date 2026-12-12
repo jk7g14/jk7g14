@@ -1,102 +1,73 @@
-<h1 align="center">Hi, I'm Jaehun Kim 👋</h1>
+# Jaehun Kim
 
-<p align="center">
-  <b>Product Builder • AI Agents & MCP • Forward Deployed • Full-Stack • CI/CD</b><br>
-  Product Builder turning scalable MVPs into real-world products.<br>
-  Product Builder since July 2026; previously Product Engineer, July 2023–June 2026.
-</p>
+Product Engineer at [Wemeet Mobility](https://wemeetmobility.com/) since November 2026, based in Seoul.
+Previously at Eoding (December 2019 - November 2026), building travel-agency software end to end: a ChatGPT App listed in the OpenAI Apps directory, an ERP AI content agent, and a web builder used by 200+ paying travel agencies.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/jaehun-kim-290bb8b6/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://jk7g14.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="./assets/resume.pdf" target="_blank">
-    <img src="https://img.shields.io/badge/Resume-PDF-444444?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
-  </a>
-</p>
+[Portfolio](https://jk7g14.vercel.app/) · [Résumé (PDF)](assets/resume.pdf) · [Résumé (JSON)](https://jk7g14.vercel.app/resume.json) · [LinkedIn](https://www.linkedin.com/in/jaehun-kim-290bb8b6/) · jk7g14@gmail.com
 
----
+## Experience
 
-### 🧠 What I Do
+### Product Engineer, Wemeet Mobility
 
-- 🚀 **Product Engineering** — MVP → Production, rapid delivery with solid foundations
-- 🏨 **Forward-Deployed Building** — design a product from a customer's real data, ship it, then build & teach the install tooling for non-developer staff
-- 🤖 **AI Products** — AI agents, MCP servers, ChatGPT Apps, multi-model image generation pipelines
-- 🧱 **Full-Stack Web** — Next.js, APIs, auth, admin tools, data-driven UX
-- ⚙️ **Infra & CI/CD** — Docker builder workflows, Jenkins/GitHub Actions, AWS deployments
-- 📱 **App (WebView) Integration** — Expo + WebView, native OAuth flows, token handoff
+Nov 2026 - Present · Seoul, South Korea
 
----
+### Product Builder, Eoding
 
-### 🔥 Tech Stack
+Jul 2026 - Nov 2026 · Seoul, South Korea
 
-<pre><code>Languages:    JavaScript/TypeScript, Python, Kotlin, SQL
-Frontend:     React, Next.js, Theme UI, Tailwind CSS, CSS modules
-Backend:      Django, Node.js (Express), Kotlin
-AI/LLM:       MCP (Model Context Protocol), Claude Code skills/plugins, OpenAI Apps SDK, AI SDK, GPT, Gemini, Grok
-Web3:         Solidity, Foundry, wagmi/viem, ethers, RainbowKit
-Database:     MariaDB, Redis
-Infra/DevOps: Docker, Jenkins, GitHub Actions, AWS (EC2, ECR, ECS)
-Mobile:       Expo (React Native), WebView
-Tools/AI:     Claude Code, Cursor, Figma-to-UI workflow</code></pre>
+- Owned discovery, architecture, and build of "Stay," a hotel-selling product for a partner travel agency: modeled its contracts for 330 hotels and built the Django/htmx ERP editor, Kotlin pricing engine, and Next.js web.
+- Built validation tooling and a browser runner/MCP plugin for Codex and Claude Code. Demonstrated one 100+ field hotel setup in 12 minutes with zero warnings; installed 7 production hotels, trained operators, and resolved a live-install failure the same day.
+- Extended Stay to new sales channels, shipped in Nov 2026: a hotel site for Air Seoul customers with prices and booking gated by access links the pricing engine verifies, and Stay hotels surfaced in the main web's search through OpenSearch.
 
----
+### Product Engineer, Eoding
 
-### 🚀 Projects (Eoding)
+Jul 2023 - Jun 2026 · Seoul, South Korea
 
-- 🏨 **Eoding Stay (hotel product + FDE setup toolkit)** — hotel-selling product designed from **330 partner rate sheets** (~248 hotels) and built across a **Django/htmx ERP editor, a Kotlin pricing engine, and a Next.js customer web**; then, forward-deployed, an open toolkit that turns one hotel contract into a checked input guide and fills the ERP screens automatically via a **browser runner or MCP server** — demonstrated **one hotel setup with 100+ fields in 12 minutes with zero warnings** → [stay-setup-guide](https://github.com/eoding/stay-setup-guide)
-- ✈️ **Stay sales channels (Air Seoul customer hotel site)** — extended Stay to new sales channels (Oct–Nov 2026): built a hotel site for **Air Seoul customers** where prices and booking open only through access links, verified by the pricing engine on every request, with per-agency domains and payment gateways in one **Next.js** app; surfaced Stay hotels in the main web's home, category, search, and collection pages through **OpenSearch** indexing and added member-only hotel pricing — shipped to production in November 2026
-- 🤖 **Eoding ChatGPT App (MCP)** — Travel product search [live on the ChatGPT Apps directory](https://chatgpt.com/apps/app/asdk_app_6943ef14c61881919c11b9ab92b31e6c) since Feb 2026: MCP server (Streamable HTTP) + OpenAI Apps SDK with interactive in-chat React widgets, backed by a TypeScript/Express search API over live ERP inventory (15,000+ products, 6,000+ cities)
-- 🎨 **Eoding Canvas (AI Agent)** — In-ERP AI agent that turns the product, price & promotion data agencies already manage in the ERP into campaign-ready banners (2–3 min) & detail pages with zero extra input (→ platform lock-in) — 4,000+ images generated across 20+ agencies: multi-model image generation (Gemini, GPT Image 2, Grok Imagine) with two-stage outpainting & fallbacks, layout-aware against 85+ production banner templates (auto-computed safe zones for headers/forms/text overlays), mask-based editing, per-agency quotas
-- 🧱 **Eoding Web Builder** — Next.js-based site builder serving 200+ paying travel agencies, who self-manage and customize their own websites
-- 🧩 **Travel Agency ERP + API Layer** — Built core ERP features in Django and Kotlin APIs as the data layer for the Web Builder
-- 💳 **Multi-PG Payment Flow** — Designed and implemented a unified payment flow integrating 4 payment gateways (PGs)
-- 📅 **Promotion Calendar System** — Rule engine for complex promos (early-bird, multi-night, overlaps, minimum-stay logic)
-- 📊 **Eoding Live Analytics** — Real-time dashboard visualizing reservations, sales, and agency trends
-- 🌏 **Philippines Global Launch** — Shipped KRW–USD multi-currency support, localization architecture, and multi-region scalability improvements
-- 🗂️ **Google Sheets CMS** — Introduced a Sheets-based CMS for B2C customization, enabling faster content control and release cycles
-- ⚙️ **AWS Deployment Automation** — CI/CD automation with safe rollbacks using GitHub Actions
+- Launched "Eoding" travel search as a ChatGPT App in Feb 2026, [listed in the OpenAI Apps directory](https://chatgpt.com/apps/app/asdk_app_6943ef14c61881919c11b9ab92b31e6c). Built its MCP server, OpenAI Apps SDK React widgets, and TypeScript/Express API over 15,000+ products across 6,000+ cities.
+- Built "Eoding Canvas," an ERP AI content agent: banners in 2-3 minutes and detail pages in 3-5 minutes using existing product and pricing data. Generated 4,000+ images across 20+ agencies, with multi-model fallbacks and quotas.
+- Led localization and KRW-USD multi-currency expansion; owned Terraform and GitHub Actions CI/CD with production rollback flows.
 
----
+### Full-Stack Engineer, Eoding
 
-### 🔗 Web3 / Crypto Projects (2018 → 2025)
+Sep 2021 - Jun 2023 · Seoul, South Korea
 
-- 🦄 **miniAMM** — Uniswap-V2-style AMM DEX built end to end (Sep 2025, blockchain cohort): swap & liquidity contracts in **Solidity + Foundry** (with tests), a **private geth chain + Blockscout explorer via Docker Compose**, and a Next.js 15 frontend with **wagmi/viem, ethers v6, RainbowKit, TypeChain** → [miniAMM-front](https://github.com/jk7g14/miniAMM-front)
-- 📈 **Deep Trading Agent** — DQN agent for **Bitcoin futures (BitMEX XBTUSD)**: CNN+GRU over 12 market features, unrealized-PnL reward, separate long/short agents with stop-loss & fixed bet sizing, backtested on 2014–2018 Bitstamp data → [deep-trading-bot](https://github.com/jk7g14/deep-trading-bot)
-- 🧾 **EtherMembership** — Ethereum smart-contract–based membership/donation system that automates member tiers (Factory + per-site Membership contracts) → [ethermembership](https://github.com/jk7g14/ethermembership)
+- Built the Next.js Web Builder, used by 200+ paying travel agencies, so non-technical staff can manage their own websites; integrated four payment gateway providers into the ERP.
 
----
+### Software Engineer, Eoding
 
-### 🧠 ML / Deep Learning Projects
+Dec 2019 - Aug 2021 · Seoul, South Korea
 
-- 🧠 **Web Server Log Anomaly Detection** — Autoencoder-based anomaly detection trained on 300GB+ logs using Distributed TensorFlow + Hadoop; GPU-accelerated inference on HDFS
-- 🌱 **Plant Growth Analysis (Computer Vision)** — Tomato growth analytics: stem thickness/length estimation + flower/fruit counting via object detection and CNNs (TensorFlow)
-- 🐟 **The Nature Conservancy Fisheries Monitoring (Kaggle)** — Top 7% finish; applied ResNet and Inception-ResNet-v2 for fisheries monitoring
+- Co-developed Django travel-agency ERP modules with real-time ERP-to-web synchronization and led the modular React/Next.js Web Builder.
 
----
+### Deep Learning Engineer, Finfra Co., Ltd
 
-### 🏆 Highlights
+Jan 2017 - Dec 2019 · Seoul, South Korea
 
-<p align="left">
-  <img src="https://img.shields.io/badge/MVP%20to%20Production-Builder-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/AI%20Agents-MCP%20%C2%B7%20ChatGPT%20Apps-orange?style=flat-square" />
-  <img src="https://img.shields.io/badge/Forward%20Deployed-Stay%20hotel%20product-008080?style=flat-square" />
-  <img src="https://img.shields.io/badge/CI%2FCD-Automation-brightgreen?style=flat-square" />
-  <img src="https://img.shields.io/badge/WebView-App%20Integration-blueviolet?style=flat-square" />
-  <img src="https://img.shields.io/badge/Next.js-Shipping%20Fast-black?style=flat-square&logo=nextdotjs" />
-</p>
+- Built plant-growth computer vision for KIST and autoencoder anomaly detection over 300GB+ of KT DS web-server logs using distributed TensorFlow and Hadoop.
 
----
+### Cloud Researcher, Korea Software Information & Communication
 
-### 💬 Let’s Connect
+Sep 2016 - Jan 2017 · Seoul, South Korea
 
-- 💼 LinkedIn → https://www.linkedin.com/in/jaehun-kim-290bb8b6
-- 🌐 Website → https://jk7g14.vercel.app
-- ✉️ Email → jk7g14@gmail.com
+- Deep learning research on distributed GPU TensorFlow and Hadoop clusters.
 
----
+## Education
 
-<p align="center"><em>“Ship fast. Build solid.”</em></p>
+- University of Southampton: MSc, Artificial Intelligence (Sep 2014 - Nov 2015)
+- Sangmyung University: BS, Computer Science (Mar 2007 - Aug 2014)
+
+## Skills
+
+- AI: OpenAI Apps SDK, MCP, AI agents, TensorFlow, computer vision, anomaly detection
+- Engineering: Python, TypeScript/JavaScript, Kotlin, SQL, Django, Next.js, React, htmx
+- Delivery: customer discovery, operator training, Terraform, GitHub Actions, AWS, Docker
+
+## Public work
+
+- [Eoding ChatGPT App](https://chatgpt.com/apps/app/asdk_app_6943ef14c61881919c11b9ab92b31e6c) (Eoding, Feb 2026): travel product search inside ChatGPT over live ERP inventory, built on MCP and the OpenAI Apps SDK.
+- [Stay setup guide](https://github.com/eoding/stay-setup-guide) (Eoding, Sep 2026): public toolkit that turns one hotel contract into a checked input guide and fills the ERP screens through a browser runner or MCP server.
+- [miniAMM-front](https://github.com/jk7g14/miniAMM-front) (Sep 2025, cohort project): Uniswap V2-style AMM with Solidity and Foundry contracts, a private geth chain with Blockscout, and a Next.js frontend. [Live demo](https://mini-amm-front.vercel.app/).
+- [deep-trading-bot](https://github.com/jk7g14/deep-trading-bot) (2019): DQN agent for Bitcoin futures, backtested on historical data.
+- [ethermembership](https://github.com/jk7g14/ethermembership) (2018): Ethereum smart contracts for website membership plans.
+
+Last updated: 2026-12-11. This page follows the canonical record at https://jk7g14.vercel.app/resume.json.
