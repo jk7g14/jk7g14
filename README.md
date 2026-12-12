@@ -59,6 +59,23 @@ Sep 2016 - Jan 2017 · Seoul, South Korea
 - Researched deep learning and built a distributed GPU TensorFlow cluster (25 PCs, Ubuntu 16.04) and a Hadoop cluster (47 PCs, CentOS 7).
 - Served as a teaching assistant for Deep Learning and IoT classes.
 
+### Software Engineer, WongJin Think Cube
+
+Sep 2011 - Feb 2012 · South Korea
+
+Held during undergraduate studies, before the BS in 2014.
+
+- Designed the architecture and developed the iPad interactive fairy tale app "Kong-Jwi Pat-Jwi".
+- Built reusable image-transformation modules using affine transforms for subsequent projects.
+
+### Teaching Assistant, KT Econovation Center
+
+Aug 2011 - Sep 2011 · South Korea
+
+Held during undergraduate studies, before the BS in 2014.
+
+- Helped teach iOS, Objective-C, and the iOS SDK.
+
 ## Education
 
 - University of Southampton: MSc, Artificial Intelligence (Sep 2014 - Nov 2015)
