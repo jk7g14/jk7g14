@@ -59,7 +59,7 @@ Sep 2016 - Jan 2017 · Seoul, South Korea
 - Researched deep learning and built a distributed GPU TensorFlow cluster (25 PCs, Ubuntu 16.04) and a Hadoop cluster (47 PCs, CentOS 7).
 - Served as a teaching assistant for Deep Learning and IoT classes.
 
-### Software Engineer, WongJin Think Cube
+### Software Engineer, Woongjin Think Cube
 
 Sep 2011 - Feb 2012 · South Korea
 
