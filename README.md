@@ -1,6 +1,7 @@
 # Jaehun Kim
 
 Product Engineer at [Wemeet Mobility](https://wemeetmobility.com/) since November 2026. Based in Goyang, South Korea (Seoul metro).
+10 years of experience since 2016: 7 in full-stack product engineering, 3 in deep learning.
 Previously at Eoding (December 2019 - November 2026), building travel-agency software end to end: a ChatGPT App listed in the OpenAI Apps directory, an ERP AI content agent, and a web builder used by 200+ paying travel agencies.
 
 [Portfolio](https://jk7g14.vercel.app/) · [Résumé (PDF)](assets/resume.pdf) · [Résumé (JSON)](https://jk7g14.vercel.app/resume.json) · [LinkedIn](https://www.linkedin.com/in/jaehun-kim-290bb8b6/) · jk7g14@gmail.com
@@ -58,16 +59,18 @@ Sep 2016 - Jan 2017 · Seoul, South Korea
 
 ## Skills
 
-- AI: OpenAI Apps SDK, MCP, AI agents, TensorFlow, computer vision, anomaly detection
-- Engineering: Python, TypeScript/JavaScript, Kotlin, SQL, Django, Next.js, React, htmx
-- Delivery: customer discovery, operator training, Terraform, GitHub Actions, AWS, Docker
+- AI: LLM applications, AI agents, Model Context Protocol (MCP), OpenAI Apps SDK, TensorFlow, computer vision, anomaly detection
+- Engineering: TypeScript, JavaScript, Python, Kotlin, SQL, Next.js, React, Node.js, Express, Django, htmx, OpenSearch
+- Delivery: customer discovery, operator training, Terraform, GitHub Actions, CI/CD, AWS, Docker
+- Languages: Korean (native), English (professional working proficiency)
 
 ## Public work
 
 - [Eoding ChatGPT App](https://chatgpt.com/apps/app/asdk_app_6943ef14c61881919c11b9ab92b31e6c) (Eoding, Feb 2026): travel product search inside ChatGPT over live ERP inventory, built on MCP and the OpenAI Apps SDK.
-- [Stay setup guide](https://github.com/eoding/stay-setup-guide) (Eoding, Sep 2026): public toolkit that turns one hotel contract into a checked input guide and fills the ERP screens through a browser runner or MCP server.
-- [miniAMM-front](https://github.com/jk7g14/miniAMM-front) (Sep 2025, cohort project): Uniswap V2-style AMM with Solidity and Foundry contracts, a private geth chain with Blockscout, and a Next.js frontend. [Live demo](https://mini-amm-front.vercel.app/).
-- [deep-trading-bot](https://github.com/jk7g14/deep-trading-bot) (2019): DQN agent for Bitcoin futures, backtested on historical data.
+- [Stay setup guide](https://github.com/eoding/stay-setup-guide) (Eoding, Sep 2026): public toolkit I built at Eoding that turns one hotel contract into a checked input guide and fills the ERP screens through a browser runner or MCP server.
+- [gemini-image-mcp](https://github.com/jk7g14/gemini-image-mcp) (Feb 2026): MCP server and JS module for generating and editing images with the Gemini API.
+- [miniAMM-front](https://github.com/jk7g14/miniAMM-front) (Sep 2025, cohort project): Next.js frontend for a Uniswap V2-style AMM on the Flare Coston2 testnet. [Live demo](https://mini-amm-front.vercel.app/). The Solidity contracts with Foundry tests and a local geth chain with Blockscout are in [cohort-1-assignments-public](https://github.com/jk7g14/cohort-1-assignments-public).
+- [deep-trading-bot](https://github.com/jk7g14/deep-trading-bot) (2018–2019): DQN agent for Bitcoin futures, backtested on historical data.
 - [ethermembership](https://github.com/jk7g14/ethermembership) (2018): Ethereum smart contracts for website membership plans.
 
 Last updated: 2026-12-12. This page follows the [canonical résumé record (JSON Resume)](https://jk7g14.vercel.app/resume.json).
