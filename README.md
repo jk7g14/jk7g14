@@ -1,6 +1,6 @@
 # Jaehun Kim
 
-Product Engineer at [Wemeet Mobility](https://wemeetmobility.com/) since November 2026, based in Seoul.
+Product Engineer at [Wemeet Mobility](https://wemeetmobility.com/) since November 2026. Based in Goyang, South Korea (Seoul metro).
 Previously at Eoding (December 2019 - November 2026), building travel-agency software end to end: a ChatGPT App listed in the OpenAI Apps directory, an ERP AI content agent, and a web builder used by 200+ paying travel agencies.
 
 [Portfolio](https://jk7g14.vercel.app/) · [Résumé (PDF)](assets/resume.pdf) · [Résumé (JSON)](https://jk7g14.vercel.app/resume.json) · [LinkedIn](https://www.linkedin.com/in/jaehun-kim-290bb8b6/) · jk7g14@gmail.com
@@ -70,4 +70,4 @@ Sep 2016 - Jan 2017 · Seoul, South Korea
 - [deep-trading-bot](https://github.com/jk7g14/deep-trading-bot) (2019): DQN agent for Bitcoin futures, backtested on historical data.
 - [ethermembership](https://github.com/jk7g14/ethermembership) (2018): Ethereum smart contracts for website membership plans.
 
-Last updated: 2026-12-11. This page follows the canonical record at https://jk7g14.vercel.app/resume.json.
+Last updated: 2026-12-12. This page follows the [canonical résumé record (JSON Resume)](https://jk7g14.vercel.app/resume.json).
